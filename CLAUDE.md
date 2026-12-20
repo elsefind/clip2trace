@@ -118,7 +118,7 @@ instead of working from memory or shelling out:
 
 | Server | Use it for |
 |---|---|
-| `github` | Issues + PRs in `dirstral/clip2trace`: create branches, open/update PRs, request reviews, search code/issues. **Preferred over the `gh` CLI** for the issue/ownership workflow (below) and the branch→PR flow. |
+| `github` | Issues + PRs in `elsefind/clip2trace`: create branches, open/update PRs, request reviews, search code/issues. **Preferred over the `gh` CLI** for the issue/ownership workflow (below) and the branch→PR flow. |
 | `context7` | Pull **current** library/SDK docs before writing code against them — Telethon, opencv, scenedetect, `@sinas/sdk`, React/Vite. Use it even for familiar libs; don't rely on stale recall. |
 | `playwright` | Browser automation / visual checks for the dashboard component (`components/dashboard.jsx`, #19/#20). |
 | `duckduckgo` | Web search backing the `docs/research/` investigation logs (Telegram global-search feasibility, Sinas mechanics). |
@@ -142,7 +142,7 @@ are not part of the clip2trace workflow — ignore them unless explicitly asked.
 
 ## Issue & ownership workflow
 
-Issues live in `dirstral/clip2trace` (GitHub). Canonical issue source is
+Issues live in `elsefind/clip2trace` (GitHub). Canonical issue source is
 `scripts/create_issues.sh`; the plan + division is in
 [docs/issue-plan.md](docs/issue-plan.md).
 

@@ -4,8 +4,8 @@ package:
   name: clip2trace
   version: "0.1.0"
   description: Telegram source tracing for reused footage in edited videos.
-  author: dirstral
-  url: https://github.com/dirstral/clip2trace
+  author: elsefind
+  url: https://github.com/elsefind/clip2trace
 
 # ---------------------------------------------------------------------------
 # NOTE on inferred field names:

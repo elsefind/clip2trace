@@ -9,7 +9,7 @@ description = "Telegram source tracing for reused footage in edited videos."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "AGPL-3.0-or-later" }
-authors = [{ name = "dirstral" }]
+authors = [{ name = "elsefind" }]
 
 # Baseline runtime deps. NOTE: inside Sinas, function dependencies must be
 # admin-approved (spec.dependencies in sinas-package.yaml). See docs/sinas-setup.md.
